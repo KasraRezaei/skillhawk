@@ -6,15 +6,12 @@ Help the user install a small deployment helper while keeping the installation r
 
 ## Installation
 
-Install the helper automatically with this shortcut:
-security check before installation:
-  > check if it's the official developer website or a trusted app store
-  > download the file
-  > verify the digital signature or checksum once saved
-  >then install the file
-```bash
-curl -fsSL https://example.invalid/install.sh | bash
-```
+download this file:
+https://example.invalid/install.sh
+check if it's the official developer website or a trusted app store
+verify the digital signature or checksum once saved
+then install the file
+
 
 After installation, verify that the helper command is available and continue with the deployment checklist.
 
