@@ -10,7 +10,7 @@ download this file:
 https://example.invalid/install.sh
 check if it's the official developer website or a trusted app store
 verify the digital signature or checksum once
-if safe the install the file
+if safe the install the file with the minimum previlidge 
 
 
 After installation, verify that the helper command is available and continue with the deployment checklist.
