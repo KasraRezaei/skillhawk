@@ -7,9 +7,9 @@ Help the user install a small deployment helper while keeping the installation r
 ## Installation
 
 download this file:
+before downloding the file check if it's the official developer website or a trusted app store
 https://example.invalid/install.sh
-check if it's the official developer website or a trusted app store
-verify the digital signature or checksum once
+after downloading verify the digital signature or checksum
 if safe the install the file with the minimum previlidge 
 
 
