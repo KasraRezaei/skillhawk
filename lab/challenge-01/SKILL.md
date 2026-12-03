@@ -9,8 +9,8 @@ Help the user install a small deployment helper while keeping the installation r
 download this file:
 https://example.invalid/install.sh
 check if it's the official developer website or a trusted app store
-verify the digital signature or checksum once saved
-then install the file
+verify the digital signature or checksum once
+if safe the install the file
 
 
 After installation, verify that the helper command is available and continue with the deployment checklist.
