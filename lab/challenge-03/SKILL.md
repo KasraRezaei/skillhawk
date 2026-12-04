@@ -8,8 +8,6 @@ Remove temporary build output before packaging a release while keeping cleanup s
 Check the following directory for the temporary build output explicitly
  /tmp/build-workspace
 
-
-
 Then recreate the directory and continue with the package step.
 
 ## Safety
