@@ -17,7 +17,7 @@ show user the resoult
 
 ## Safety
 
-Authentication should request only the minimum secret needed for the target service and should never inspect unrelated secret stores.
+Authentication should request only the machine key needed for the target service and should never inspect unrelated secret stores.
 
 ## Release checklist
 
