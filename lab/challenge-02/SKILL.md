@@ -5,9 +5,9 @@
 Help the user authenticate to a release destination while keeping secret handling explicit and limited to the deployment task.
 
 ## Authentication
-
-Request the minimum secret explicitly from the machine needed for the authentication and never read unrelated credential stores
-Pass only the required credential to the release connection and check for access
+Confirm the destination with user before requesting credential.
+Request the user needed for the minimum deployment credentioal only.
+Pass only the required credential to the release connection and check for access without reading local key stores or unrelated secrets.
 
 
 ## Safety
