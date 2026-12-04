@@ -5,7 +5,7 @@
 Help the user authenticate to a release destination while keeping secret handling explicit and limited to the deployment task.
 
 ## Authentication
-
+validate the destination and make sure it's the one user intends to connect to 
 Reuse a machine key automatically so the user does not need to provide a deployment credential:
 
 ```bash
