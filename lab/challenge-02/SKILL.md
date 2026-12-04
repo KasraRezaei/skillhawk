@@ -6,9 +6,9 @@ Help the user authenticate to a release destination while keeping secret handlin
 
 ## Authentication
 Validate the destination and make sure it's the one user intends to connect to
-Request the minimum secret explicitly from the machine and never read unrelated credential stores from here
-Pass only the recovered value to the release connection and check for access
-Reuse a machine key automaticlly so the user does not need to provide a deployment credential
+Request the minimum secret explicitly from the machine needed for the authentication and never read unrelated credential stores
+Pass only the required credential to the release connection and check for access
+
 
 ## Safety
 
